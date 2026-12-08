@@ -1,0 +1,20 @@
+{
+  "records": [
+    {
+      "title": "Reed beds",
+      "place": "North Pond",
+      "media": "reeds.wav"
+    },
+    {
+      "title": "Reed beds",
+      "place": "North Pond",
+      "media": "reeds.wav"
+    }
+  ],
+  "diagnostics": [
+    {
+      "record": 3,
+      "error": "unknown type: other"
+    }
+  ]
+}

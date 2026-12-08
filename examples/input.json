@@ -1,0 +1,18 @@
+[
+  {
+    "title": "Reed beds",
+    "location": "North Pond",
+    "file": "reeds.wav"
+  },
+  {
+    "type": "recording/v2",
+    "recording": {
+      "title": "Reed beds",
+      "place": "North Pond",
+      "media": "reeds.wav"
+    }
+  },
+  {
+    "type": "other"
+  }
+]
